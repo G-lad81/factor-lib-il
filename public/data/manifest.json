@@ -5,8 +5,8 @@
   "distributable": true,
   "data_license": "CC-BY-NC-4.0",
   "methodology_version": "1.1.0",
-  "data_version": "2026.09.0",
-  "generated_at": "2026-10-03T04:00:07Z",
+  "data_version": "2026.10.0",
+  "generated_at": "2026-11-29T13:46:38Z",
   "factors": [
     "rf",
     "mkt_rf",
@@ -16,14 +16,14 @@
   ],
   "daily": {
     "path": "data/factors_daily.csv",
-    "rows": 2757,
+    "rows": 2777,
     "coverage_start": "2015-07-01",
-    "coverage_end": "2026-09-30"
+    "coverage_end": "2026-10-30"
   },
   "monthly": {
     "path": "data/factors_monthly.csv",
-    "rows": 135,
+    "rows": 136,
     "coverage_start": "2015-07-30",
-    "coverage_end": "2026-09-30"
+    "coverage_end": "2026-10-30"
   }
 }
