@@ -1,54 +1,54 @@
 {
-  "data_version": "2026.10.0",
-  "generated_at": "2026-11-29T13:46:38Z",
+  "data_version": "2026.11.0",
+  "generated_at": "2026-12-03T05:00:07Z",
   "window": {
     "start": "2015-07-30",
-    "end": "2026-10-30",
-    "months": 136
+    "end": "2026-11-30",
+    "months": 137
   },
   "risk_free": {
-    "mean_ann": 0.01537472,
-    "mean_monthly": 0.00127229
+    "mean_ann": 0.0154923,
+    "mean_monthly": 0.00128195
   },
   "factors": {
     "mkt_rf": {
-      "mean_monthly": 0.00733665,
-      "vol_monthly": 0.04293217,
-      "sharpe_ann": 0.5919777,
-      "t_stat_hac": 2.05503011,
-      "p_value_hac": 0.0398761,
+      "mean_monthly": 0.00730051,
+      "vol_monthly": 0.04277613,
+      "sharpe_ann": 0.59121041,
+      "t_stat_hac": 2.0583547,
+      "p_value_hac": 0.0395561,
       "max_drawdown": -0.34402447
     },
     "smb": {
-      "mean_monthly": 0.00118548,
-      "vol_monthly": 0.02335984,
-      "sharpe_ann": 0.17579806,
-      "t_stat_hac": 0.4853802,
-      "p_value_hac": 0.62740668,
-      "max_drawdown": -0.34397877
+      "mean_monthly": 0.00153055,
+      "vol_monthly": 0.02362167,
+      "sharpe_ann": 0.22445435,
+      "t_stat_hac": 0.63349714,
+      "p_value_hac": 0.52640905,
+      "max_drawdown": -0.34987017
     },
     "hml": {
-      "mean_monthly": 0.0074777,
-      "vol_monthly": 0.03483048,
-      "sharpe_ann": 0.74370203,
-      "t_stat_hac": 1.8492173,
-      "p_value_hac": 0.06442644,
+      "mean_monthly": 0.00750199,
+      "vol_monthly": 0.03470335,
+      "sharpe_ann": 0.74885101,
+      "t_stat_hac": 1.86885615,
+      "p_value_hac": 0.06164283,
       "max_drawdown": -0.41406421
     },
     "mom": {
-      "mean_monthly": 0.01412176,
-      "vol_monthly": 0.03958176,
-      "sharpe_ann": 1.23590303,
-      "t_stat_hac": 3.90571051,
-      "p_value_hac": 9.395e-05,
-      "max_drawdown": -0.32018817
+      "mean_monthly": 0.01408854,
+      "vol_monthly": 0.03943789,
+      "sharpe_ann": 1.2374932,
+      "t_stat_hac": 3.92129966,
+      "p_value_hac": 8.807e-05,
+      "max_drawdown": -0.32018815
     }
   },
   "notes": {
     "frictionless": "Returns are frictionless: no transaction costs, spreads or market impact are deducted. They are not attainable trading returns.",
     "inference": "Mean and volatility are monthly. t-statistics use Newey-West (HAC) standard errors and test the monthly mean; |t| > 2 corresponds to roughly 5% significance.",
     "sharpe": "Sharpe is annualised as sqrt(12) x monthly mean / monthly deviation. No risk-free rate is subtracted: MKT-RF is already an excess return and the long-short factors are zero-investment portfolios.",
-    "power": "Over 136 months only an annualized Sharpe near 0.6 is detectable at |t| > 2, so a statistically insignificant factor is not necessarily a zero.",
+    "power": "Over 137 months only an annualized Sharpe near 0.6 is detectable at |t| > 2, so a statistically insignificant factor is not necessarily a zero.",
     "window": "Every factor is measured over the same window, so the figures are directly comparable."
   }
 }
